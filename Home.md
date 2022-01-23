@@ -1,1 +1,1 @@
-Welcome to the wiki-notes wiki!
+This is the wiki for the courses I'm taking
